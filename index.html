@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121316">
+<meta name="robots" content="noindex">
+<title>12 Pubs of Christmas · Cork</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+</head>
+<body>
+<header id="top">
+  <div class="brand">12 PUBS <span>of Christmas · Cork</span></div>
+  <div id="now" class="now">Loading…</div>
+</header>
+
+<main>
+  <section id="view-map" class="view active">
+    <div id="map"></div>
+    <div id="stop-card" class="card stop-card"></div>
+  </section>
+
+  <section id="view-rules" class="view">
+    <div id="rules"></div>
+  </section>
+
+  <section id="view-penalties" class="view">
+    <div id="penalties"></div>
+  </section>
+
+  <section id="view-ideas" class="view">
+    <div id="ideas"></div>
+  </section>
+
+  <section id="view-admin" class="view">
+    <div id="admin"></div>
+  </section>
+</main>
+
+<nav id="tabs">
+  <button data-view="map" class="active">Map</button>
+  <button data-view="rules">Rules</button>
+  <button data-view="penalties">Penalties</button>
+  <button data-view="ideas">Ideas</button>
+  <button data-view="admin" id="tab-admin" hidden>Admin</button>
+</nav>
+
+<div id="sheet" class="sheet" hidden></div>
+<div id="toast" class="toast" hidden></div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
